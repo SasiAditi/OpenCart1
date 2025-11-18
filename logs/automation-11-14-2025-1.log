@@ -1,0 +1,46 @@
+12:00:16.614[main]INFO  testCases.TC001_AccountRegistrationTest - ---Finished TC001_AccountRegistrationTest---
+12:00:20.550[main]INFO  testCases.TC001_AccountRegistrationTest - ---Starting TC001_AccountRegistrationTest---
+12:00:20.669[main]INFO  testCases.TC001_AccountRegistrationTest - ---My Account has been clicked---
+12:00:21.246[main]INFO  testCases.TC001_AccountRegistrationTest - ---Register has been clicked---
+12:00:21.799[main]INFO  testCases.TC001_AccountRegistrationTest - ---Validating Confirmation Message---
+12:00:22.529[main]INFO  testCases.TC001_AccountRegistrationTest - ---Finished TC001_AccountRegistrationTest---
+12:00:58.901[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\crossbrowsertest.xml"
+12:00:58.920[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\crossbrowsertest.xml] otherwise TestNG may fail or not work as expected.
+12:00:59.127[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\crossbrowsertest.xml
+
+12:01:03.397[TestNG-tests-2]INFO  testCases.TC001_AccountRegistrationTest - ---Starting TC001_AccountRegistrationTest---
+12:01:03.727[TestNG-tests-2]INFO  testCases.TC001_AccountRegistrationTest - ---My Account has been clicked---
+12:01:03.802[TestNG-tests-1]INFO  testCases.TC001_AccountRegistrationTest - ---Starting TC001_AccountRegistrationTest---
+12:01:04.071[TestNG-tests-1]INFO  testCases.TC001_AccountRegistrationTest - ---My Account has been clicked---
+12:01:04.441[TestNG-tests-2]INFO  testCases.TC001_AccountRegistrationTest - ---Register has been clicked---
+12:01:04.752[TestNG-tests-1]INFO  testCases.TC001_AccountRegistrationTest - ---Register has been clicked---
+12:01:06.446[TestNG-tests-2]INFO  testCases.TC001_AccountRegistrationTest - ---Validating Confirmation Message---
+12:01:06.478[TestNG-tests-2]INFO  testCases.TC001_AccountRegistrationTest - ---Finished TC001_AccountRegistrationTest---
+12:01:06.705[TestNG-tests-1]INFO  testCases.TC001_AccountRegistrationTest - ---Validating Confirmation Message---
+12:01:06.755[TestNG-tests-1]INFO  testCases.TC001_AccountRegistrationTest - ---Finished TC001_AccountRegistrationTest---
+12:34:36.994[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml"
+12:34:37.016[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml] otherwise TestNG may fail or not work as expected.
+12:34:37.277[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml
+
+12:35:02.153[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml"
+12:35:02.170[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml] otherwise TestNG may fail or not work as expected.
+12:35:02.358[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml
+
+12:35:24.088[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml"
+12:35:24.108[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml] otherwise TestNG may fail or not work as expected.
+12:35:24.288[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml
+
+12:36:37.917[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml"
+12:36:37.933[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml] otherwise TestNG may fail or not work as expected.
+12:36:38.121[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml
+
+09:57:55.435[main]DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml"
+09:57:55.459[main]WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml] otherwise TestNG may fail or not work as expected.
+09:57:55.792[main]INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2445185\eclipse-workspace\OpentCart1\master.xml
+
